@@ -1,14 +1,12 @@
-PI = 3.14159
+import math
 
 
 def calculate_rectangle_area(width, height):
-    """Возвращает площадь прямоугольника."""
     return width * height
 
 
 def calculate_circle_area(radius):
-    """Возвращает площадь круга."""
-    return PI * radius * radius
+    return math.pi * radius * radius
 
 
 width, height = map(float, input("Ширина и высота: ").split())
