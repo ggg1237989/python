@@ -1,0 +1,8 @@
+TAX_RATE = 0.13
+
+income = float(input("Введите годовой доход: "))
+tax = income * TAX_RATE
+
+print(f"Доход: {income:,.2f} руб.")
+print(f"Налог: {tax:,.2f} руб.")
+print(f"На руки: {income - tax:,.2f} руб.")
