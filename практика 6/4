@@ -1,4 +1,7 @@
-x1, y1, x2, y2 = map(int, input("Введите координаты двух клеток: ").split())
+x1 = int(input("Столбец 1: "))
+y1 = int(input("Строка 1: "))
+x2 = int(input("Столбец 2: "))
+y2 = int(input("Строка 2: "))
 
 if abs(x1 - x2) == abs(y1 - y2):
     print("YES")
