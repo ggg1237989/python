@@ -2,7 +2,4 @@ count = 0
 
 while True:
     name = input("имена участников, каждого:")
-    if name == "Александра":
-        counting = True
-    elif name == "Левон":
-print(count)
+   
