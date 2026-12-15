@@ -1,0 +1,13 @@
+count = 0
+counting = False
+
+while True:
+    name = input("имена участников, каждое на отдельной строке:")
+    if name == "Александра":
+        counting = True
+    elif name == "Левон":
+        break
+    elif counting:
+        count += 1
+
+print(count)
