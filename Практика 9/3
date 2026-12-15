@@ -1,0 +1,8 @@
+n = int(input("введите цену за услугу ведьмака:"))
+count = 0
+
+for coin in (25, 10, 5, 1):
+    count += n // coin
+    n %= coin
+
+print(count)
