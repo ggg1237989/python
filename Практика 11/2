@@ -1,1 +1,10 @@
+for byki in range(11):
+    for korovy in range(21):
+        for telyata in range(201):
+            Сумма = 10 * byki + 5 * korovy + 0.5 * telyata
+            Всего = byki + korovy + telyata
 
+
+            if Сумма == 100 and Всего >= 1:
+                print('Быки:', byki, 'Коровы:', korovy, 'Телята:', telyata)
+                break
